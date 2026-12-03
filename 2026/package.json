@@ -10,6 +10,11 @@
   "author": "",
   "license": "ISC",
   "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.13.0",
+      "onFail": "download"
+    },
     "packageManager": {
       "name": "pnpm",
       "version": "12.25.1",
